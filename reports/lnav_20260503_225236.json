@@ -1,0 +1,14 @@
+{
+  "agent_name": "lnav",
+  "status": "no_config",
+  "issues": [
+    {
+      "file_path": "N/A",
+      "line_number": null,
+      "issue_type": "misconfiguration",
+      "severity": "medium",
+      "description": "No lnav configuration files found",
+      "recommended_fix": "Create lnav config at one of: [~/.lnav/configs/default/config.json ~/.config/lnav/config.json ~/.lnav/formats/installed/default]"
+    }
+  ]
+}

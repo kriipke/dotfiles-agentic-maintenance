@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-05-03T22:52:11-04:00",
+  "total_agents": 1,
+  "agents_with_issues": 1,
+  "total_issues": 1,
+  "by_severity": {
+    "critical": 1
+  },
+  "by_agent": {
+    "doesnotexist": {
+      "issue_count": 1,
+      "status": "error"
+    }
+  },
+  "by_type": {
+    "error": 1
+  },
+  "critical_issues": [
+    {
+      "agent": "doesnotexist",
+      "issue": {
+        "file_path": "/Users/spencersmolen/codebase/dotfiles-agentic-maintenance/agents/doesnotexist/audit",
+        "line_number": null,
+        "issue_type": "error",
+        "severity": "critical",
+        "description": "Agent build failed: ",
+        "recommended_fix": "Check agent audit.go for compile errors"
+      }
+    }
+  ],
+  "all_issues": [
+    {
+      "agent": "doesnotexist",
+      "issue": {
+        "file_path": "/Users/spencersmolen/codebase/dotfiles-agentic-maintenance/agents/doesnotexist/audit",
+        "line_number": null,
+        "issue_type": "error",
+        "severity": "critical",
+        "description": "Agent build failed: ",
+        "recommended_fix": "Check agent audit.go for compile errors"
+      }
+    }
+  ]
+}

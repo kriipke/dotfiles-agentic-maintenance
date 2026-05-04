@@ -1,0 +1,294 @@
+{
+  "timestamp": "2026-05-03T22:54:40-04:00",
+  "total_agents": 13,
+  "agents_with_issues": 10,
+  "total_issues": 19,
+  "by_severity": {
+    "critical": 1,
+    "high": 1,
+    "medium": 17
+  },
+  "by_agent": {
+    "fd": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "fzf": {
+      "issue_count": 0,
+      "status": "success"
+    },
+    "git": {
+      "issue_count": 1,
+      "status": "success"
+    },
+    "grc": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "iterm": {
+      "issue_count": 0,
+      "status": "success"
+    },
+    "lnav": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "lsd": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "nnn": {
+      "issue_count": 0,
+      "status": "success"
+    },
+    "nvim": {
+      "issue_count": 2,
+      "status": "success"
+    },
+    "opencode": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "rg": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "starship": {
+      "issue_count": 8,
+      "status": "success"
+    },
+    "zsh": {
+      "issue_count": 2,
+      "status": "success"
+    }
+  },
+  "by_type": {
+    "duplicate": 11,
+    "error": 2,
+    "misconfiguration": 6
+  },
+  "critical_issues": [
+    {
+      "agent": "zsh",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.zprofile",
+        "line_number": null,
+        "issue_type": "error",
+        "severity": "critical",
+        "description": "",
+        "recommended_fix": "Fix the syntax error reported by the tool"
+      }
+    }
+  ],
+  "all_issues": [
+    {
+      "agent": "zsh",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.zprofile",
+        "line_number": null,
+        "issue_type": "error",
+        "severity": "critical",
+        "description": "",
+        "recommended_fix": "Fix the syntax error reported by the tool"
+      }
+    },
+    {
+      "agent": "nvim",
+      "issue": {
+        "file_path": "~/.config/nvim/init.lua",
+        "line_number": null,
+        "issue_type": "error",
+        "severity": "high",
+        "description": "open ~/.config/nvim/init.lua: no such file or directory",
+        "recommended_fix": "Ensure the file is readable"
+      }
+    },
+    {
+      "agent": "zsh",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.zshenv",
+        "line_number": 61,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: PATH at lines [61 63 80 81 174 181]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "nvim",
+      "issue": {
+        "file_path": "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/rplugin.vim",
+        "line_number": 7,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: s at lines [7 28 44 58]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "git",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.gitconfig",
+        "line_number": 3,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: program at lines [3 5]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "opencode",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No opencode configuration files found",
+        "recommended_fix": "Create opencode config at one of: [~/.config/opencode/opencode.json ~/.config/opencode/config.json ~/.config/opencode/AGENTS.md ~/.opencode.json]"
+      }
+    },
+    {
+      "agent": "lsd",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No lsd configuration files found",
+        "recommended_fix": "Create lsd config at one of: [~/.config/lsd/config.yaml ~/.config/lsd/colors.yaml ~/.config/lsd/icons.yaml]"
+      }
+    },
+    {
+      "agent": "grc",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No grc configuration files found",
+        "recommended_fix": "Create grc config at one of: [~/.grc.conf ~/.config/grc/grc.conf ~/.config/grc/colourfiles/conf.log]"
+      }
+    },
+    {
+      "agent": "lnav",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No lnav configuration files found",
+        "recommended_fix": "Create lnav config at one of: [~/.lnav/configs/default/config.json ~/.config/lnav/config.json ~/.lnav/formats/installed/default]"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 54,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: truncation_symbol at lines [54 71]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 88,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: disabled at lines [88 119 125 128 180 186 199 202 207]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 215,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: description at lines [215 222 229]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 217,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: when at lines [217 224 231]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 53,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: truncation_length at lines [53 70]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 68,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: symbol at lines [68 110 134 139 146 152 157 162 167 172 177 183 189 194 210 216 223 230]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 7,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: format at lines [7 49 67 74 89 95 106 112 117 123 130 136 141 148 154 159 164 169 174 179 185 191 196 203 212 219 226 233]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "starship",
+      "issue": {
+        "file_path": "/Users/spencersmolen/.config/starship.toml",
+        "line_number": 50,
+        "issue_type": "duplicate",
+        "severity": "medium",
+        "description": "Duplicate definition: style at lines [50 69 75 96 107 111 131 135 140 147 153 158 163 168 173 178 184 190 195 204 211 218 225 232]",
+        "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+      }
+    },
+    {
+      "agent": "rg",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No rg configuration files found",
+        "recommended_fix": "Create rg config at one of: [~/.ripgreprc ~/.config/ripgrep/rc $RIPGREP_CONFIG_PATH]"
+      }
+    },
+    {
+      "agent": "fd",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No fd configuration files found",
+        "recommended_fix": "Create fd config at one of: [~/.fdignore ~/.config/fd/ignore ~/.config/fd/fdignore]"
+      }
+    }
+  ]
+}

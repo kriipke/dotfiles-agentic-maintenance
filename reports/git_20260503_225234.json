@@ -1,0 +1,22 @@
+{
+  "agent_name": "git",
+  "status": "success",
+  "issues": [
+    {
+      "file_path": "/Users/spencersmolen/.gitconfig",
+      "line_number": 3,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: program at lines [3 5]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    }
+  ],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/.gitconfig",
+      "/Users/spencersmolen/.gitignore_global",
+      "/Users/spencersmolen/.config/git/ignore"
+    ],
+    "version": "git version 2.50.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "agent_name": "nvim",
+  "status": "success",
+  "issues": [
+    {
+      "file_path": "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/rplugin.vim",
+      "line_number": 7,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: s at lines [7 28 44 58]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    }
+  ],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/.config/nvim/init.lua",
+      "/Users/spencersmolen/.config/nvim/init.lua",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/ftplugin.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/indent.vim",
+      "~/.config/nvim/init.lua",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/filetype.lua",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/syntax/syntax.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/syntax/synload.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/gzip.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/matchit.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/matchparen.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/netrwPlugin.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/rplugin.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/shada.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/spellfile.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/tarPlugin.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/tutor.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/zipPlugin.vim",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/editorconfig.lua",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/man.lua",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/osc52.lua",
+      "/opt/homebrew/Cellar/neovim/0.10.3/share/nvim/runtime/plugin/tohtml.lua"
+    ],
+    "version": "NVIM v0.10.3"
+  }
+}

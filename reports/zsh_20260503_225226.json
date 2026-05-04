@@ -1,0 +1,30 @@
+{
+  "agent_name": "zsh",
+  "status": "success",
+  "issues": [
+    {
+      "file_path": "/Users/spencersmolen/.zprofile",
+      "line_number": null,
+      "issue_type": "error",
+      "severity": "critical",
+      "description": "",
+      "recommended_fix": "Fix the syntax error reported by the tool"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.zshenv",
+      "line_number": 61,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: PATH at lines [61 63 80 81 174 181]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    }
+  ],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/.zshenv",
+      "/Users/spencersmolen/.zprofile",
+      "/Users/spencersmolen/.zshrc"
+    ],
+    "version": "zsh 5.9.0.1-dev (arm-apple-darwin22.5.0)"
+  }
+}

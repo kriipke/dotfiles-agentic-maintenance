@@ -1,0 +1,12 @@
+{
+  "agent_name": "fzf",
+  "status": "success",
+  "issues": [],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/.fzf.zsh",
+      "/Users/spencersmolen/.fzf.bash"
+    ],
+    "version": "0.65.1 (brew)"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-05-03T22:51:50-04:00",
+  "total_agents": 2,
+  "agents_with_issues": 2,
+  "total_issues": 2,
+  "by_severity": {
+    "medium": 2
+  },
+  "by_agent": {
+    "fd": {
+      "issue_count": 1,
+      "status": "no_config"
+    },
+    "rg": {
+      "issue_count": 1,
+      "status": "no_config"
+    }
+  },
+  "by_type": {
+    "misconfiguration": 2
+  },
+  "critical_issues": null,
+  "all_issues": [
+    {
+      "agent": "rg",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No rg configuration files found",
+        "recommended_fix": "Create rg config at one of: [~/.ripgreprc ~/.config/ripgrep/rc $RIPGREP_CONFIG_PATH]"
+      }
+    },
+    {
+      "agent": "fd",
+      "issue": {
+        "file_path": "N/A",
+        "line_number": null,
+        "issue_type": "misconfiguration",
+        "severity": "medium",
+        "description": "No fd configuration files found",
+        "recommended_fix": "Create fd config at one of: [~/.fdignore ~/.config/fd/ignore ~/.config/fd/fdignore]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "agent_name": "iterm",
+  "status": "success",
+  "issues": [],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/Library/Preferences/com.googlecode.iterm2.plist"
+    ],
+    "version": ""
+  }
+}

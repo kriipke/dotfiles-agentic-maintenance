@@ -1,0 +1,14 @@
+{
+  "agent_name": "lsd",
+  "status": "no_config",
+  "issues": [
+    {
+      "file_path": "N/A",
+      "line_number": null,
+      "issue_type": "misconfiguration",
+      "severity": "medium",
+      "description": "No lsd configuration files found",
+      "recommended_fix": "Create lsd config at one of: [~/.config/lsd/config.yaml ~/.config/lsd/colors.yaml ~/.config/lsd/icons.yaml]"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "agent_name": "nnn",
+  "status": "success",
+  "issues": [],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/.config/nnn/plugins/.nmv",
+      "/Users/spencersmolen/.config/nnn/plugins/.cbcp"
+    ],
+    "version": "5.1"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "agent_name": "starship",
+  "status": "success",
+  "issues": [
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 50,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: style at lines [50 69 75 96 107 111 131 135 140 147 153 158 163 168 173 178 184 190 195 204 211 218 225 232]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 88,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: disabled at lines [88 119 125 128 180 186 199 202 207]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 54,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: truncation_symbol at lines [54 71]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 68,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: symbol at lines [68 110 134 139 146 152 157 162 167 172 177 183 189 194 210 216 223 230]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 53,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: truncation_length at lines [53 70]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 7,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: format at lines [7 49 67 74 89 95 106 112 117 123 130 136 141 148 154 159 164 169 174 179 185 191 196 203 212 219 226 233]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 215,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: description at lines [215 222 229]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    },
+    {
+      "file_path": "/Users/spencersmolen/.config/starship.toml",
+      "line_number": 217,
+      "issue_type": "duplicate",
+      "severity": "medium",
+      "description": "Duplicate definition: when at lines [217 224 231]",
+      "recommended_fix": "Consolidate the duplicate definitions and keep the intended final value"
+    }
+  ],
+  "metadata": {
+    "files": [
+      "/Users/spencersmolen/.config/starship.toml"
+    ],
+    "version": "starship 1.17.1"
+  }
+}

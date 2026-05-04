@@ -1,0 +1,14 @@
+{
+  "agent_name": "rg",
+  "status": "no_config",
+  "issues": [
+    {
+      "file_path": "N/A",
+      "line_number": null,
+      "issue_type": "misconfiguration",
+      "severity": "medium",
+      "description": "No rg configuration files found",
+      "recommended_fix": "Create rg config at one of: [~/.ripgreprc ~/.config/ripgrep/rc $RIPGREP_CONFIG_PATH]"
+    }
+  ]
+}

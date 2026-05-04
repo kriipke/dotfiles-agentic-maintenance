@@ -1,0 +1,14 @@
+{
+  "agent_name": "fd",
+  "status": "no_config",
+  "issues": [
+    {
+      "file_path": "N/A",
+      "line_number": null,
+      "issue_type": "misconfiguration",
+      "severity": "medium",
+      "description": "No fd configuration files found",
+      "recommended_fix": "Create fd config at one of: [~/.fdignore ~/.config/fd/ignore ~/.config/fd/fdignore]"
+    }
+  ]
+}

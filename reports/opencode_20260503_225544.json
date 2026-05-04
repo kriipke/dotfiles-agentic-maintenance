@@ -1,0 +1,14 @@
+{
+  "agent_name": "opencode",
+  "status": "no_config",
+  "issues": [
+    {
+      "file_path": "N/A",
+      "line_number": null,
+      "issue_type": "misconfiguration",
+      "severity": "medium",
+      "description": "No opencode configuration files found",
+      "recommended_fix": "Create opencode config at one of: [~/.config/opencode/opencode.json ~/.config/opencode/config.json ~/.config/opencode/AGENTS.md ~/.opencode.json]"
+    }
+  ]
+}
